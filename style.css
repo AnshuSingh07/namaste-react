@@ -1,0 +1,10 @@
+#main {
+  background-color: thistle;
+  padding: 2rem;
+}
+#child1 {
+  background-color: hotpink;
+}
+#child2 {
+  background-color: skyblue;
+}
