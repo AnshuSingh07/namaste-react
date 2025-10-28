@@ -1,6 +1,12 @@
+import React from "react";
+import ReactDOM from "react-dom/client";
 // creating nested structure using core of react
 
-const child1 = React.createElement("h1", { id: "child1" }, "Hi I'm Child 1");
+const child1 = React.createElement(
+  "h1",
+  { id: "child1" },
+  "This is Namaste React 🚀"
+);
 const child2 = React.createElement("h1", { id: "child2" }, "Hi I'm Child 2");
 const main = React.createElement(
   "main", // element
