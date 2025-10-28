@@ -51,3 +51,23 @@ root.render(main);
 <br>
 
 # Episode-02-Igniting Our App🔥
+
+## PARCEL is a BEAST 💪💪
+
+- Hot Module Replacement (HMR)
+- File Watcher Algorithm – C++
+- Caching (faster builds)
+- Dev and Production Build
+- Local Server (Provides Port Number)
+- Minification
+- Compression
+- Bundling
+- Cleaning our code
+- Consistent Hashing
+- Code Splitting (Chunking)
+- Differential Bundling (Support older browsers , declaring targets in `browserslist` in `package.json`)
+- Diagnostics (Error Handling)
+- Zero Config
+- Tree Shaking
+- Image Optimization (Loading image in our web page is the most costly operation , parcel does img opt. for us)
+- HTTPS on Dev (provides https on development environment : `npx parcel index.html --https`)
